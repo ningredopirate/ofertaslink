@@ -2,6 +2,46 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 213437,
+        titulo: "Bluetooth + 2.4G Mouse de modo duplo recarregável luz colorida 800-1200-1600 DPI clique silencioso design ergonômico",
+        loja: "AliExpress",
+        categoria: "Eletronicos",
+        precoAntigo: 59.80,
+        precoAtual: 20.04,
+        imagem: "https://ae-pic-a1.aliexpress-media.com/kf/S638bd3201b064bee8895b14301b60475D.jpg_220x220q75.jpg_.avif",
+        link: "https://s.click.aliexpress.com/e/_c4enbKLT"
+    },
+    {
+        id: 13437,
+        titulo: "12 Pares, Meias Masculinas de Algodão, Respiráveis, Meias Esportivas de Cano Médio, Verão, Secagem Rápida",
+        loja: "AliExpress",
+        categoria: "Moda",
+        precoAntigo: 56.67,
+        precoAtual: 31.96,
+        imagem: "https://ae-pic-a1.aliexpress-media.com/kf/Sd4dfd1c9b6f944d5aec83015b575af5f7.jpg_220x220q75.jpg_.avif",
+        link: "https://s.click.aliexpress.com/e/_c4k0vT7P"
+    },
+    {
+        id: 1347,
+        titulo: "Caixa de Som Portátil Bluetooth com LED Rádio FM USB e SD Musica",
+        loja: "AliExpress",
+        categoria: "Eletronicos",
+        precoAntigo: 119.99,
+        precoAtual: 36.76,
+        imagem: "https://ae-pic-a1.aliexpress-media.com/kf/A74574ed401ff47fabeba6a8e7e6b10fbg.png_220x220.png_.avif",
+        link: "https://s.click.aliexpress.com/e/_c4aWAxVx"
+    },
+    {
+        id: 1947,
+        titulo: "Caixa de Som Torre Aiwa AWS-T2W-02 Bluetooth 2300W RMS Amplificada - Bivolt",
+        loja: "AliExpress",
+        categoria: "Eletronicos",
+        precoAntigo: 1899.00,
+        precoAtual: 1590.16,
+        imagem: "https://ae-pic-a1.aliexpress-media.com/kf/S7565eed0ec074bedbe4337fbf21eeea0e.jpg_220x220q75.jpg_.avif",
+        link: "https://s.click.aliexpress.com/e/_c39WHgat"
+    },
+    {
         id: 1337,
         titulo: "Grand Theft Auto VI | XBOX Series S/X",
         loja: "Instant Gaming",
