@@ -2,10 +2,60 @@
 // Substitua os campos 'link' pelos seus links reais de afiliado
 const produtos = [
     {
+        id: 1,
+        titulo: "Resident Evil Requiem | Steam PC",
+        loja: "Nuuvem",
+        categoria: "Games_PC",
+        precoAntigo: 299.00,
+        precoAtual: 148.90,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/68eff7497168d2d3767fb964/banners/qrfzy94igjzcvgmidlbs.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fresident-evil-requiem"
+    },
+    {
+        id: 2,
+        titulo: "Assassin's Creed Valhalla | Ubisoft Connect PC",
+        loja: "Nuuvem",
+        categoria: "Games_PC",
+        precoAntigo: 199.99,
+        precoAtual: 19.99,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/618bc9cae127655db9dc19d4/banners/ie4k27rcpytepvqfhtoz.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fassassins-creed-valhalla"
+    },
+    {
+        id: 3,
+        titulo: "Grand Theft Auto VI | PlayStation 5",
+        loja: "Nuuvem",
+        categoria: "Playstation_5",
+        precoAntigo: 449.90,
+        precoAtual: 449.90,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/5a5fc7f4881024760a00008b/banners/wvy4d3l9rxnv1zyaks1n.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fbundle%2Fgrand-theft-auto-6-playstation"
+    },
+    {
+        id: 4,
+        titulo: "Grand Theft Auto VI | XBOX Series S/X",
+        loja: "Nuuvem",
+        categoria: "XBOX_S-X",
+        precoAntigo: 449.90,
+        precoAtual: 449.90,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/5a5fc7f4881024760a00008b/banners/wvy4d3l9rxnv1zyaks1n.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fgrand-theft-auto-6-xbox-console"
+    },
+    {
+        id: 5,
+        titulo: "The Legend of Zelda™: Ocarina of Time + Nintendo Switch Online 12M | Nintendo Switch 2",
+        loja: "Nuuvem",
+        categoria: "Nintendo_Switch_2",
+        precoAntigo: 439.80,
+        precoAtual: 395.82,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/63c1c0ba0a6ad0001664e135/banners/komwu7bqz7kyojegpou6.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fthe-legend-of-zelda-fans-nintendo-switch-online"
+    },
+    {
         id: 1797177761943,
         titulo: "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
         loja: "Amazon",
-        categoria: "Consoles",
+        categoria: "Console",
         precoAntigo: 2699.90,
         precoAtual: 1757.40,
         imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61JwTVae3+L._AC_SL1000_.jpg",
@@ -15,7 +65,7 @@ const produtos = [
         id: 1797177604120,
         titulo: "Apple iPhone 16e de 128 GB — Preto",
         loja: "Amazon",
-        categoria: "Smartphones",
+        categoria: "Smartphone",
         precoAntigo: 5799.00,
         precoAtual: 3035.08,
         imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/412RWxKFt8L._AC_SL1000_.jpg",
@@ -25,7 +75,7 @@ const produtos = [
         id: 1797177497016,
         titulo: "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
         loja: "Amazon",
-        categoria: "Consoles",
+        categoria: "Console",
         precoAntigo: 5099.90,
         precoAtual: 4649.90,
         imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71IkUBtdDGL._AC_SL1500_.jpg",
