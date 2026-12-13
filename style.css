@@ -402,7 +402,7 @@ body {
     margin: 6px 0 12px;
     color: var(--text-main);
     display: -webkit-box;
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
@@ -497,7 +497,7 @@ body {
 }
 
 .store-links a:hover {
-    color: #38bdf8;
+    color: red;
 }
 
 .disclaimer {

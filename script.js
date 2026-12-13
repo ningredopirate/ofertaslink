@@ -52,6 +52,36 @@ const produtos = [
         link: "https://onelink.shein.com/64/6b5amjadtto2?ismg_ol=Hk2m6P5kg5a_01_KOC-C"
     },
     {
+        id: 1797176693345,
+        titulo: "Kit 2 Body Femininos Careca Manga Curta | Suplex Confortável | Moda Verão Casual",
+        loja: "Shein",
+        categoria: "Moda",
+        precoAntigo: 36.99,
+        precoAtual: 20.90,
+        imagem: "https://img.ltwebstatic.com/v4/p/spmp/2025/07/25/e2/1753380470127a8be6fa8c187648f2456621b5d532_thumbnail_220x293.webp",
+        link: "https://onelink.shein.com/64/6b5a0q03g4yr?ismg_ol=FXeZBPBDieZ_01_KOC-C"
+    },
+    {
+        id: 1797176475626,
+        titulo: "kit 2 Calças jeans Feminina Flare",
+        loja: "Shein",
+        categoria: "Moda",
+        precoAntigo: 84.90,
+        precoAtual: 80.65,
+        imagem: "https://img.ltwebstatic.com/images3_spmp/2024/11/16/85/17316943609a9b8962c6af13942cdd143e6c7d8a61_thumbnail_220x293.webp",
+        link: "https://onelink.shein.com/64/6b59uuvse9ll?ismg_ol=4oEBnoBnboR_01_KOC-C"
+    },
+    {
+        id: 1797167568596,
+        titulo: "Macaquinho Feminino Moda Verao Duna",
+        loja: "Shein",
+        categoria: "Moda",
+        precoAntigo: 44.99,
+        precoAtual: 25.20,
+        imagem: "https://img.ltwebstatic.com/v4/j/spmp/2026/11/29/a7/179588716348af4292b321a97523b9300eaf409f9f_thumbnail_220x293.webp",
+        link: "https://onelink.shein.com/64/6b4w32e7hwxs?ismg_ol=27QNAs5zJM3_01_KOC-C"
+    },
+    {
         id: 1797176875209,
         titulo: "Vestido Multicolorido Infantil e Adolescente com Babados nas Mangas Menina 4 a 16 Anos",
         loja: "Shein",
