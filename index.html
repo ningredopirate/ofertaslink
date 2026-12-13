@@ -4,178 +4,222 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ofertas Link - As Melhores Promoções em um Só Lugar</title>
+    <title>Ofertas Link | As Melhores Promoções e Cupons</title>
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
-    <!-- Ícones via FontAwesome -->
+    <!-- Ícones via FontAwesome CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <meta name='impact-site-verification' value='78d8475e-19cc-484b-b0be-61ccaf19c318'>
 </head>
 
 <body>
 
-    <!-- Cabeçalho -->
-    <header class="header">
-        <div class="container header-content">
+    <!-- Cabeçalho Principal -->
+    <header class="navbar">
+        <div class="container nav-content">
             <a href="#" class="logo">
-                <i class="fa-solid fa-tag"></i> Ofertas <span>Link</span>
+                <i class="fa-solid fa-tags"></i> Ofertas<span>Link</span>
             </a>
-            <nav class="nav-links">
-                <a href="#destaques">Destaques</a>
-                <a href="#busca">Buscar Ofertas</a>
-                <a href="#lojas">Lojas Parceiras</a>
-            </nav>
+
+            <!-- Barra de Busca Rápida + Botão Filtro Avançado -->
+            <div class="search-wrapper">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Buscar jogos, eletrônicos, roupas...">
+                    <button id="searchBtn" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <button id="toggleAdvancedBtn" class="btn-advanced">
+                    <i class="fa-solid fa-sliders"></i> Filtros Avançados
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu de Busca Avançada (Expansível) -->
+        <div id="advancedSearchMenu" class="advanced-menu">
+            <div class="container advanced-grid">
+                <div class="filter-group">
+                    <label for="storeFilter">Loja Parceira:</label>
+                    <select id="storeFilter">
+                        <option value="all">Todas as Lojas</option>
+                        <option value="Amazon">Amazon</option>
+                        <option value="Mercado Livre">Mercado Livre</option>
+                        <option value="Shopee">Shopee</option>
+                        <option value="AliExpress">AliExpress</option>
+                        <option value="Shein">Shein</option>
+                        <option value="Nuuvem">Nuuvem</option>
+                        <option value="Instant Gaming">Instant Gaming</option>
+                        <option value="Green Man Gaming">Green Man Gaming</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="categoryFilter">Categoria:</label>
+                    <select id="categoryFilter">
+                        <option value="all">Todas as Categorias</option>
+                        <option value="Games_PC">Jogos PC</option>
+                        <option value="XBOX_S_X">Jogos XBOX Series S|X</option>
+                        <option value="PS5">Jogos PlayStation 5</option>
+                        <option value="Switch_2">Jogos Nintendo Switch 2</option>
+                        <option value="Console">Consoles</option>
+                        <option value="Smartphone">Smartphones</option>
+                        <option value="Hardware">Hardware & Periféricos</option>
+                        <option value="Eletronicos">Eletrônicos & Casa</option>
+                        <option value="Moda">Moda & Acessórios</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="maxPriceFilter">Preço Máximo (R$):</label>
+                    <input type="number" id="maxPriceFilter" placeholder="Ex: 250" min="0">
+                </div>
+
+                <div class="filter-group">
+                    <label for="sortFilter">Ordenar por:</label>
+                    <select id="sortFilter">
+                        <option value="featured">Destaques</option>
+                        <option value="price-asc">Menor Preço</option>
+                        <option value="price-desc">Maior Preço</option>
+                        <option value="discount">Maior Desconto</option>
+                    </select>
+                </div>
+
+                <div class="filter-actions">
+                    <button id="resetFiltersBtn" class="btn-reset">Limpar Filtros</button>
+                </div>
+            </div>
         </div>
     </header>
 
-    <!-- Carrossel de Banners -->
-    <section id="destaques" class="carousel-section">
-        <div class="carousel-container">
-            <div class="carousel-slide active" style="background: linear-gradient(135deg, #ee4d2d, #ff7337);">
-                <div class="slide-content">
-                    <span class="badge">CUPONS EXCLUSIVOS</span>
-                    <h2>Super Ofertas Shopee & AliExpress</h2>
-                    <p>Frete grátis e descontos de até 70% em eletrônicos e utilidades.</p>
-                    <a href="#busca" class="btn-slide" onclick="filtrarPorLoja('Shopee')">Ver Ofertas</a>
+    <!-- Carrossel de Destaques -->
+    <section class="carousel-section">
+        <div class="carousel-container" id="carousel">
+            <div class="carousel-slides" id="carouselSlides">
+                <!-- Slide 1 -->
+                <div class="slide active" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);">
+                    <div class="slide-content">
+                        <span class="badge-promo">OFERTA RELÂMPAGO</span>
+                        <h2>Até 75% OFF em Keys de PC</h2>
+                        <p>Os melhores lançamentos na Nuuvem, Instant Gaming e Green Man Gaming com ativação imediata.
+                        </p>
+                        <a href="#produtos" class="btn-cta" onclick="filtrarPorCategoriaRapida('Games')">Ver Ofertas
+                            Gamer</a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80"
+                        alt="Setup Gamer">
                 </div>
-            </div>
-            <div class="carousel-slide" style="background: linear-gradient(135deg, #232f3e, #37475a);">
-                <div class="slide-content">
-                    <span class="badge">ENTREGA RÁPIDA</span>
-                    <h2>Semana Tech na Amazon e Mercado Livre</h2>
-                    <p>Notebooks, smartphones e periféricos com entrega Full e Prime.</p>
-                    <a href="#busca" class="btn-slide" onclick="filtrarPorLoja('Amazon')">Conferir Agora</a>
+
+                <!-- Slide 2 -->
+                <div class="slide" style="background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);">
+                    <div class="slide-content">
+                        <span class="badge-promo">FRETE GRÁTIS & CUPONS</span>
+                        <h2>Hardware e Tech com Preço Baixo</h2>
+                        <p>Seleção diária verificada na Amazon, Mercado Livre e AliExpress.</p>
+                        <a href="#produtos" class="btn-cta" onclick="filtrarPorCategoriaRapida('Hardware')">Explorar
+                            Hardware</a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80"
+                        alt="Hardware PC">
                 </div>
-            </div>
-            <div class="carousel-slide" style="background: linear-gradient(135deg, #1a1a2e, #0f3460);">
-                <div class="slide-content">
-                    <span class="badge">GAMERS & MODA</span>
-                    <h2>Jogos na Nuuvem & Tendências na Shein</h2>
-                    <p>Ativação oficial Steam/PC e os melhores looks com preço baixo.</p>
-                    <a href="#busca" class="btn-slide" onclick="filtrarPorLoja('Nuuvem')">Explorar</a>
+
+                <!-- Slide 3 -->
+                <div class="slide" style="background: linear-gradient(135deg, #3f1d2e 0%, #701a3c 100%);">
+                    <div class="slide-content">
+                        <span class="badge-promo">ACHADINHOS DA SEMANA</span>
+                        <h2>Moda, Casa e Utilidades</h2>
+                        <p>Descontos exclusivos na Shein e Shopee atualizados todos os dias.</p>
+                        <a href="#produtos" class="btn-cta" onclick="filtrarPorCategoriaRapida('Moda')">Conferir
+                            Achadinhos</a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=800&q=80"
+                        alt="Compras Online">
                 </div>
             </div>
 
-            <button class="carousel-btn prev" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
-            <button class="carousel-btn next" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
-
+            <!-- Controles do Carrossel -->
+            <button class="carousel-btn prev" id="prevSlide" aria-label="Anterior"><i
+                    class="fa-solid fa-chevron-left"></i></button>
+            <button class="carousel-btn next" id="nextSlide" aria-label="Próximo"><i
+                    class="fa-solid fa-chevron-right"></i></button>
             <div class="carousel-dots" id="carouselDots"></div>
         </div>
     </section>
 
-    <!-- Menu Avançado de Busca e Filtros -->
-    <section id="busca" class="search-section container">
-        <div class="search-box">
-            <h3><i class="fa-solid fa-sliders"></i> Busca Avançada de Ofertas</h3>
-            <div class="filters-grid">
-                <!-- Campo de Texto -->
-                <div class="filter-group search-input-group">
-                    <label for="searchInput">O que você procura?</label>
-                    <div class="input-icon">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                        <input type="text" id="searchInput" placeholder="Ex: Fone Bluetooth, Jogo PC, Vestido...">
-                    </div>
-                </div>
-
-                <!-- Filtro de Loja -->
-                <div class="filter-group">
-                    <label for="storeFilter">Loja Parceira</label>
-                    <select id="storeFilter">
-                        <option value="todas">Todas as Lojas</option>
-                        <option value="Shopee">Shopee</option>
-                        <option value="Mercado Livre">Mercado Livre</option>
-                        <option value="Amazon">Amazon</option>
-                        <option value="AliExpress">AliExpress</option>
-                        <option value="Shein">Shein</option>
-                        <option value="Nuuvem">Nuuvem</option>
-                    </select>
-                </div>
-
-                <!-- Filtro de Categoria -->
-                <div class="filter-group">
-                    <label for="categoryFilter">Categoria</label>
-                    <select id="categoryFilter">
-                        <option value="todas">Todas as Categorias</option>
-                        <option value="Eletrônicos">Eletrônicos</option>
-                        <option value="Games_PC">Jogos PC</option>
-                        <option value="XBOX_S-X">Jogos XBOX S|X</option>
-                        <option value="Playstation_5">Jogos Playstation 5</option>
-                        <option value="Nintendo_Switch_2">Jogos Nintendo Switch 2</option>
-                        <option value="Console">Consoles</option>
-                        <option value="Smartphone">Smartphones</option>
-                        <option value="GPU">Placas de Vídeo</option>
-                        <option value="Ferramentas">Ferramentas</option>
-                        <option value="Moda">Moda</option>
-                        <option value="Tênis">Tênis</option>
-                        <option value="Casa">Casa e Cozinha</option>
-                    </select>
-                </div>
-
-                <!-- Ordenação -->
-                <div class="filter-group">
-                    <label for="sortFilter">Ordenar por</label>
-                    <select id="sortFilter">
-                        <option value="relevancia">Mais Relevantes</option>
-                        <option value="menor-preco">Menor Preço</option>
-                        <option value="maior-preco">Maior Preço</option>
-                    </select>
-                </div>
-            </div>
-
-            <div class="filter-actions">
-                <span id="resultsCount">Mostrando 6 ofertas</span>
-                <button id="clearFiltersBtn" class="btn-clear"><i class="fa-solid fa-rotate-left"></i> Limpar
-                    Filtros</button>
-            </div>
+    <!-- Barra de Atalho Rápido de Lojas -->
+    <section class="stores-bar container">
+        <span class="stores-label">Filtrar por loja:</span>
+        <div class="stores-pills" id="storePills">
+            <button class="pill active" data-store="all">Todas</button>
+            <button class="pill" data-store="Amazon">Amazon</button>
+            <button class="pill" data-store="Mercado Livre">Mercado Livre</button>
+            <button class="pill" data-store="Shopee">Shopee</button>
+            <button class="pill" data-store="AliExpress">AliExpress</button>
+            <button class="pill" data-store="Shein">Shein</button>
+            <button class="pill" data-store="Nuuvem">Nuuvem</button>
+            <button class="pill" data-store="Instant Gaming">Instant Gaming</button>
+            <button class="pill" data-store="Green Man Gaming">Green Man Gaming</button>
         </div>
     </section>
 
     <!-- Vitrine de Produtos -->
-    <main class="container products-section">
-        <div id="productsGrid" class="products-grid">
-            <!-- Os cards serão inseridos dinamicamente via JavaScript -->
+    <main id="produtos" class="container main-content">
+        <div class="section-header">
+            <h2>Ofertas em Destaque</h2>
+            <span id="resultsCount">Mostrando 0 ofertas</span>
         </div>
-        <div id="noResults" class="no-results hidden">
-            <i class="fa-solid fa-box-open"></i>
-            <h4>Nenhuma oferta encontrada</h4>
-            <p>Tente buscar por outro termo ou limpe os filtros selecionados.</p>
-        </div>
+
+        <!-- Grid preenchido dinamicamente pelo JavaScript -->
+        <div class="products-grid" id="productsGrid"></div>
     </main>
 
     <!-- Rodapé -->
-    <footer id="lojas" class="footer">
+    <footer class="footer">
         <div class="container footer-grid">
             <div class="footer-col">
-                <a href="#" class="logo footer-logo">
-                    <i class="fa-solid fa-tag"></i> Ofertas <span>Link</span>
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-tags"></i> Ofertas<span>Link</span>
                 </a>
-                <p>Curadoria diária das melhores promoções, cupons de desconto e ofertas relâmpago das maiores lojas do
-                    Brasil e do mundo.</p>
+                <p class="footer-desc">
+                    O Ofertas Link seleciona as melhores promoções, cupons de desconto e ofertas relâmpago das maiores
+                    lojas do Brasil e do mundo.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                </div>
             </div>
 
             <div class="footer-col">
                 <h4>Lojas Parceiras</h4>
-                <ul class="store-links">
-                    <li><a href="#busca" onclick="filtrarPorLoja('Shopee')">Shopee</a></li>
-                    <li><a href="#busca" onclick="filtrarPorLoja('Mercado Livre')">Mercado Livre</a></li>
-                    <li><a href="#busca" onclick="filtrarPorLoja('Amazon')">Amazon</a></li>
-                    <li><a href="#busca" onclick="filtrarPorLoja('AliExpress')">AliExpress</a></li>
-                    <li><a href="#busca" onclick="filtrarPorLoja('Shein')">Shein</a></li>
-                    <li><a href="#busca" onclick="filtrarPorLoja('Nuuvem')">Nuuvem</a></li>
+                <ul>
+                    <li><a href="#produtos" onclick="selecionarLojaRodape('Amazon')">Amazon</a></li>
+                    <li><a href="#produtos" onclick="selecionarLojaRodape('Mercado Livre')">Mercado Livre</a></li>
+                    <li><a href="#produtos" onclick="selecionarLojaRodape('Shopee')">Shopee</a></li>
+                    <li><a href="#produtos" onclick="selecionarLojaRodape('AliExpress')">AliExpress</a></li>
+                    <li><a href="#produtos" onclick="selecionarLojaRodape('Shein')">Shein</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Lojas de Games</h4>
+                <ul>
+                    <li><a href="#produtos" onclick="selecionarLojaRodape('Nuuvem')">Nuuvem</a></li>
+                    <li><a href="#produtos" onclick="selecionarLojaRodape('Instant Gaming')">Instant Gaming</a></li>
+                    <li><a href="#produtos" onclick="selecionarLojaRodape('Green Man Gaming')">Green Man Gaming</a></li>
                 </ul>
             </div>
 
             <div class="footer-col">
                 <h4>Aviso de Afiliado</h4>
-                <p class="disclaimer">
-                    O <strong>Ofertas Link</strong> participa de programas de afiliados. Ao clicar nos links e realizar
-                    uma compra, podemos receber uma pequena comissão sem nenhum custo adicional para você. Os preços
-                    podem sofrer alteração sem aviso prévio.
+                <p class="affiliate-notice">
+                    Participamos de programas de afiliados. Ao clicar nos links e realizar uma compra, podemos receber
+                    uma pequena comissão sem nenhum custo adicional para você. Os preços podem sofrer alteração sem
+                    aviso prévio.
                 </p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Ofertas Link. Todos os direitos reservados.</p>
+            <p>&copy; 2026 Ofertas Link - Todos os direitos reservados.</p>
             <p>CNPJ: 60.353.627/0001-58</p>
         </div>
     </footer>
