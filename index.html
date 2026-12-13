@@ -4,272 +4,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OfertasLink | Shopee, Mercado Livre, Amazon, Shein e Aliexpress</title>
+    <title>Ofertas Link - As Melhores Promoções em um Só Lugar</title>
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Ícones via FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
 
-    <!-- Cabeçalho e Menu Avançado de Busca -->
+    <!-- Cabeçalho -->
     <header class="header">
-        <div class="container header-top">
-            <a href="https://ofertaslink.shop/" class="logo">
-                <i class="fa-solid fa-bolt"></i> Ofertas<span>Link</span>
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-tag"></i> Ofertas <span>Link</span>
             </a>
-
-            <!-- Barra de Busca Avançada -->
-            <div class="search-advanced">
-                <select id="filter-store" aria-label="Filtrar por Loja">
-                    <option value="all">Todas as Lojas</option>
-                    <option value="shopee">Shopee</option>
-                    <option value="mercadolivre">Mercado Livre</option>
-                    <option value="amazon">Amazon</option>
-                    <option value="shein">Shein</option>
-                    <option value="aliexpress">Aliexpress</option>
-                </select>
-
-                <input type="text" id="search-input" placeholder="Buscar produto, marca ou palavra-chave...">
-
-                <button id="btn-search" type="button">
-                    <i class="fa-solid fa-magnifying-glass"></i> Buscar
-                </button>
-            </div>
-
-            <button id="toggle-admin-btn" class="btn-admin-toggle" title="Adicionar Produto">
-                <i class="fa-solid fa-plus"></i> Novo Link
-            </button>
+            <nav class="nav-links">
+                <a href="#destaques">Destaques</a>
+                <a href="#busca">Buscar Ofertas</a>
+                <a href="#lojas">Lojas Parceiras</a>
+            </nav>
         </div>
-
-        <!-- Filtros Secundários (Categoria, Preço e Ordenação) -->
-        <nav class="filter-bar">
-            <div class="container filter-bar-inner">
-                <div class="filter-group">
-                    <label for="filter-category"><i class="fa-solid fa-layer-group"></i> Categoria:</label>
-                    <select id="filter-category">
-                        <option value="all">Todas</option>
-                        <option value="eletronicos">Eletrônicos</option>
-                        <option value="casa">Casa & Cozinha</option>
-                        <option value="moda">Moda & Acessórios</option>
-                        <option value="gamer">Setup & Gamer</option>
-                        <option value="smartphone">Smartphone</option>
-                        <option value="tenis">Tênis</option>
-                        <option value="livros">Livros</option>
-                        <option value="ferramentas">Ferramentas</option>
-                        <option value="gpu">Placa de Vídeo</option>
-                    </select>
-                </div>
-
-                <div class="filter-group">
-                    <label for="filter-max-price"><i class="fa-solid fa-tag"></i> Até R$:</label>
-                    <input type="number" id="filter-max-price" placeholder="Ex: 250" min="0" step="10">
-                </div>
-
-                <div class="filter-group">
-                    <label for="sort-products"><i class="fa-solid fa-arrow-down-wide-short"></i> Ordenar:</label>
-                    <select id="sort-products">
-                        <option value="recent">Mais Recentes</option>
-                        <option value="price-asc">Menor Preço</option>
-                        <option value="price-desc">Maior Preço</option>
-                    </select>
-                </div>
-
-                <button id="clear-filters" class="btn-clear">Limpar Filtros</button>
-            </div>
-        </nav>
     </header>
 
-    <!-- Painel Rápido para Colar Link de Afiliado -->
-    <section id="admin-panel" class="admin-panel hidden">
-        <div class="container">
-            <div class="admin-box">
-                <div class="admin-header">
-                    <h2><i class="fa-solid fa-link"></i> Cadastrar Produto por Link de Afiliado</h2>
-                    <button id="close-admin-btn" class="close-btn">&times;</button>
+    <!-- Carrossel de Banners -->
+    <section id="destaques" class="carousel-section">
+        <div class="carousel-container">
+            <div class="carousel-slide active" style="background: linear-gradient(135deg, #ee4d2d, #ff7337);">
+                <div class="slide-content">
+                    <span class="badge">CUPONS EXCLUSIVOS</span>
+                    <h2>Super Ofertas Shopee & AliExpress</h2>
+                    <p>Frete grátis e descontos de até 70% em eletrônicos e utilidades.</p>
+                    <a href="#busca" class="btn-slide" onclick="filtrarPorLoja('Shopee')">Ver Ofertas</a>
                 </div>
-
-                <div class="link-fetcher">
-                    <input type="url" id="affiliate-url"
-                        placeholder="Cole aqui o link da Shopee, Mercado Livre ou Amazon...">
-                    <button type="button" id="btn-fetch-link" class="btn-primary">
-                        <i class="fa-solid fa-wand-magic-sparkles"></i> Carregar Dados do Link
-                    </button>
-                </div>
-                <p id="fetch-status" class="status-msg"></p>
-
-                <!-- Pré-visualização e Ajuste Rápido -->
-                <form id="product-form" class="product-form">
-                    <div class="preview-card">
-                        <img id="preview-img" src="https://placehold.co/300x300/18181b/00f5d4?text=Imagem+do+Produto"
-                            alt="Prévia">
-                        <span id="preview-store-badge" class="badge">Loja</span>
-                    </div>
-
-                    <div class="form-fields">
-                        <div class="field-row">
-                            <div class="field">
-                                <label>Título do Produto</label>
-                                <input type="text" id="prod-title" required
-                                    placeholder="Nome identificado automaticamente">
-                            </div>
-                            <div class="field small">
-                                <label>Valor (R$)</label>
-                                <input type="number" id="prod-price" step="0.01" required placeholder="99.90">
-                            </div>
-                        </div>
-
-                        <div class="field-row">
-                            <div class="field">
-                                <label>URL da Imagem (preenchida automaticamente ou cole aqui)</label>
-                                <input type="url" id="prod-img" required placeholder="https://...">
-                            </div>
-                            <div class="field small">
-                                <label>Loja</label>
-                                <select id="prod-store">
-                                    <option value="shopee">Shopee</option>
-                                    <option value="mercadolivre">Mercado Livre</option>
-                                    <option value="amazon">Amazon</option>
-                                    <option value="shein">Shein</option>
-                                    <option value="aliexpress">Aliexpress</option>
-                                </select>
-                            </div>
-                            <div class="field small">
-                                <label>Categoria</label>
-                                <select id="prod-category">
-                                    <option value="eletronicos">Eletrônicos</option>
-                                    <option value="casa">Casa & Cozinha</option>
-                                    <option value="moda">Moda & Acessórios</option>
-                                    <option value="gamer">Setup & Gamer</option>
-                                    <option value="smartphone">Smartphone</option>
-                                    <option value="tenis">Tênis</option>
-                                    <option value="livros">Livros</option>
-                                    <option value="ferramentas">Ferramentas</option>
-                                    <option value="gpu">Placa de Vídeo</option>
-                                </select>
-                            </div>
-                        </div>
-
-                        <div class="form-actions">
-                            <button type="submit" class="btn-success">
-                                <i class="fa-solid fa-check"></i> Publicar na Vitrine
-                            </button>
-                            <button type="button" id="btn-export-json" class="btn-secondary"
-                                title="Copiar lista para salvar no código">
-                                <i class="fa-solid fa-code"></i> Exportar Lista (JS)
-                            </button>
-                        </div>
-                    </div>
-                </form>
             </div>
+            <div class="carousel-slide" style="background: linear-gradient(135deg, #232f3e, #37475a);">
+                <div class="slide-content">
+                    <span class="badge">ENTREGA RÁPIDA</span>
+                    <h2>Semana Tech na Amazon e Mercado Livre</h2>
+                    <p>Notebooks, smartphones e periféricos com entrega Full e Prime.</p>
+                    <a href="#busca" class="btn-slide" onclick="filtrarPorLoja('Amazon')">Conferir Agora</a>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background: linear-gradient(135deg, #1a1a2e, #0f3460);">
+                <div class="slide-content">
+                    <span class="badge">GAMERS & MODA</span>
+                    <h2>Jogos na Nuuvem & Tendências na Shein</h2>
+                    <p>Ativação oficial Steam/PC e os melhores looks com preço baixo.</p>
+                    <a href="#busca" class="btn-slide" onclick="filtrarPorLoja('Nuuvem')">Explorar</a>
+                </div>
+            </div>
+
+            <button class="carousel-btn prev" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="carousel-btn next" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+
+            <div class="carousel-dots" id="carouselDots"></div>
         </div>
     </section>
 
-    <!-- Carrossel de Destaques -->
-    <section class="carousel-section">
-        <div class="container">
-            <div class="carousel" id="main-carousel">
-                <div class="carousel-track" id="carousel-track">
-                    <div class="carousel-slide active" style="background: linear-gradient(135deg, #ee4d2d, #ff7337);">
-                        <div class="slide-content">
-                            <span class="slide-tag">SHOPEE OFERTAS</span>
-                            <h2>Achadinhos com Frete Grátis e Cupons</h2>
-                            <p>Seleção diária dos produtos mais vendidos com entrega rápida.</p>
-                            <button onclick="filtrarPorLoja('shopee')" class="btn-slide">Ver Ofertas Shopee</button>
-                        </div>
-                    </div>
-
-                    <div class="carousel-slide"
-                        style="background: linear-gradient(135deg, #ffe600, #f5b800); color: #111;">
-                        <div class="slide-content">
-                            <span class="slide-tag dark">MERCADO LIVRE</span>
-                            <h2>Entrega Full no Mesmo Dia</h2>
-                            <p>Eletrônicos, ferramentas e utilidades com garantia oficial.</p>
-                            <button onclick="filtrarPorLoja('mercadolivre')" class="btn-slide dark">Ver Ofertas Mercado
-                                Livre</button>
-                        </div>
-                    </div>
-
-                    <div class="carousel-slide"
-                        style="background: linear-gradient(135deg, white, black); color: #111;">
-                        <div class="slide-content">
-                            <span class="slide-tag dark">SHEIN</span>
-                            <h2>Achadinhos Shein com os Melhores Preços</h2>
-                            <p>Seleção diária das Melhores Ofertas.</p>
-                            <button onclick="filtrarPorLoja('shein')" class="btn-slide dark">Ver Ofertas Shein</button>
-                        </div>
-                    </div>
-
-                    <div class="carousel-slide"
-                        style="background: linear-gradient(135deg, red, black); color: #111;">
-                        <div class="slide-content">
-                            <span class="slide-tag dark">ALIEXPRESS</span>
-                            <h2>Achadinhos AliExpress com os Melhores Preços</h2>
-                            <p>Seleção diária das Melhores Ofertas.</p>
-                            <button onclick="filtrarPorLoja('aliexpress')" class="btn-slide dark">Ver Ofertas AliExpress</button>
-                        </div>
-                    </div>
-
-                    <div class="carousel-slide" style="background: linear-gradient(135deg, #131921, #232f3e);">
-                        <div class="slide-content">
-                            <span class="slide-tag amazon">AMAZON PRIME</span>
-                            <h2>Top Eletrônicos e Setup Gamer</h2>
-                            <p>Os melhores preços em hardware, livros e dispositivos inteligentes.</p>
-                            <button onclick="filtrarPorLoja('amazon')" class="btn-slide amazon">Ver Ofertas
-                                Amazon</button>
-                        </div>
+    <!-- Menu Avançado de Busca e Filtros -->
+    <section id="busca" class="search-section container">
+        <div class="search-box">
+            <h3><i class="fa-solid fa-sliders"></i> Busca Avançada de Ofertas</h3>
+            <div class="filters-grid">
+                <!-- Campo de Texto -->
+                <div class="filter-group search-input-group">
+                    <label for="searchInput">O que você procura?</label>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="searchInput" placeholder="Ex: Fone Bluetooth, Jogo PC, Vestido...">
                     </div>
                 </div>
 
-                <button class="carousel-btn prev" id="prev-slide" aria-label="Anterior">&#10094;</button>
-                <button class="carousel-btn next" id="next-slide" aria-label="Próximo">&#10095;</button>
-                <div class="carousel-dots" id="carousel-dots"></div>
+                <!-- Filtro de Loja -->
+                <div class="filter-group">
+                    <label for="storeFilter">Loja Parceira</label>
+                    <select id="storeFilter">
+                        <option value="todas">Todas as Lojas</option>
+                        <option value="Shopee">Shopee</option>
+                        <option value="Mercado Livre">Mercado Livre</option>
+                        <option value="Amazon">Amazon</option>
+                        <option value="AliExpress">AliExpress</option>
+                        <option value="Shein">Shein</option>
+                        <option value="Nuuvem">Nuuvem</option>
+                    </select>
+                </div>
+
+                <!-- Filtro de Categoria -->
+                <div class="filter-group">
+                    <label for="categoryFilter">Categoria</label>
+                    <select id="categoryFilter">
+                        <option value="todas">Todas as Categorias</option>
+                        <option value="Eletrônicos">Eletrônicos</option>
+                        <option value="Gamespc">Games PC</option>
+                        <option value="Gamesxbox">Games XBOX</option>
+                        <option value="Gamesplay">Games Playstation</option>
+                        <option value="Consoles">Consoles</option>
+                        <option value="Smartphones">Smartphones</option>
+                        <option value="GPU">Placas de Vídeo</option>
+                        <option value="Ferramentas">Ferramentas</option>
+                        <option value="Moda">Moda</option>
+                        <option value="Tênis">Tênis</option>
+                        <option value="Casa">Casa e Cozinha</option>
+                    </select>
+                </div>
+
+                <!-- Ordenação -->
+                <div class="filter-group">
+                    <label for="sortFilter">Ordenar por</label>
+                    <select id="sortFilter">
+                        <option value="relevancia">Mais Relevantes</option>
+                        <option value="menor-preco">Menor Preço</option>
+                        <option value="maior-preco">Maior Preço</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filter-actions">
+                <span id="resultsCount">Mostrando 6 ofertas</span>
+                <button id="clearFiltersBtn" class="btn-clear"><i class="fa-solid fa-rotate-left"></i> Limpar
+                    Filtros</button>
             </div>
         </div>
     </section>
 
     <!-- Vitrine de Produtos -->
-    <main class="container main-content">
-        <div class="section-header">
-            <h2><i class="fa-solid fa-fire"></i> Ofertas em Destaque</h2>
-            <span id="results-count">0 produtos encontrados</span>
+    <main class="container products-section">
+        <div id="productsGrid" class="products-grid">
+            <!-- Os cards serão inseridos dinamicamente via JavaScript -->
         </div>
-
-        <div id="products-grid" class="products-grid">
-            <!-- Os cards serão renderizados via JavaScript -->
+        <div id="noResults" class="no-results hidden">
+            <i class="fa-solid fa-box-open"></i>
+            <h4>Nenhuma oferta encontrada</h4>
+            <p>Tente buscar por outro termo ou limpe os filtros selecionados.</p>
         </div>
     </main>
 
     <!-- Rodapé -->
-    <footer class="footer">
+    <footer id="lojas" class="footer">
         <div class="container footer-grid">
             <div class="footer-col">
-                <h3><i class="fa-solid fa-bolt"></i> Ofertas<span>Link</span></h3>
-                <p>Curadoria independente das melhores promoções da Shopee, Mercado Livre, Amazon, Shein e Aliexpress em um só lugar.</p>
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-tag"></i> Ofertas <span>Link</span>
+                </a>
+                <p>Curadoria diária das melhores promoções, cupons de desconto e ofertas relâmpago das maiores lojas do
+                    Brasil e do mundo.</p>
             </div>
 
             <div class="footer-col">
                 <h4>Lojas Parceiras</h4>
-                <ul>
-                    <li><a href="#" onclick="filtrarPorLoja('shopee'); return false;">Ofertas Shopee</a></li>
-                    <li><a href="#" onclick="filtrarPorLoja('mercadolivre'); return false;">Ofertas Mercado Livre</a>
-                    </li>
-                    <li><a href="#" onclick="filtrarPorLoja('amazon'); return false;">Ofertas Amazon</a></li>
-                    <li><a href="#" onclick="filtrarPorLoja('aliexpress'); return false;">Ofertas AliExpress</a></li>
-                    <li><a href="#" onclick="filtrarPorLoja('shein'); return false;">Ofertas Shein</a></li>
+                <ul class="store-links">
+                    <li><a href="#busca" onclick="filtrarPorLoja('Shopee')">Shopee</a></li>
+                    <li><a href="#busca" onclick="filtrarPorLoja('Mercado Livre')">Mercado Livre</a></li>
+                    <li><a href="#busca" onclick="filtrarPorLoja('Amazon')">Amazon</a></li>
+                    <li><a href="#busca" onclick="filtrarPorLoja('AliExpress')">AliExpress</a></li>
+                    <li><a href="#busca" onclick="filtrarPorLoja('Shein')">Shein</a></li>
+                    <li><a href="#busca" onclick="filtrarPorLoja('Nuuvem')">Nuuvem</a></li>
                 </ul>
             </div>
 
             <div class="footer-col">
                 <h4>Aviso de Afiliado</h4>
-                <p class="disclaimer">Como participante de programas de afiliados (Amazon Associatos, Mercado Livre,
-                    Shopee, Shein e Aliexpress), podemos receber comissões por compras qualificadas sem custo adicional para você.</p>
+                <p class="disclaimer">
+                    O <strong>Ofertas Link</strong> participa de programas de afiliados. Ao clicar nos links e realizar
+                    uma compra, podemos receber uma pequena comissão sem nenhum custo adicional para você. Os preços
+                    podem sofrer alteração sem aviso prévio.
+                </p>
             </div>
         </div>
-
         <div class="footer-bottom">
-            <p>&copy; 2026 OfertasLink - Todos os direitos reservados. Preços sujeitos a alteração nas lojas oficiais.
-            </p>
+            <p>&copy; 2026 Ofertas Link. Todos os direitos reservados.</p>
             <p>CNPJ: 60.353.627/0001-58</p>
         </div>
     </footer>
