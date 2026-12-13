@@ -32,34 +32,34 @@ const produtos = [
         link: "https://link.amazon/B08R7prn9"
     },
     {
-        id: 4,
-        titulo: "Elden Ring - Chave de Ativação Oficial PC (Steam)",
-        loja: "Nuuvem",
-        categoria: "Games",
-        precoAntigo: 229.90,
-        precoAtual: 149.90,
-        imagem: "https://placehold.co/300x300/f8fafc/1e293b?text=Jogo+PC+Steam",
-        link: "https://nuuvem.com"
+        id: 1797177321033,
+        titulo: "Fone de Ouvido Bluetooth X8 Sem Fio – 1 Unidade (Somente Lado Direito), Gancho de Orelha, Controle por Toque, Microfone Integrado",
+        loja: "Shein",
+        categoria: "Eletrônicos",
+        precoAntigo: 96.00,
+        precoAtual: 19.22,
+        imagem: "https://img.ltwebstatic.com/v4/p/spmp/2026/10/26/42/1792984230a9de7de3e42122be1ee2832890206634.webp",
+        link: "https://onelink.shein.com/64/6b5aww792lwc?ismg_ol=KwjrU2x95gb_01_KOC-C"
     },
     {
-        id: 5,
-        titulo: "Jaqueta Corta-Vento Impermeável Unissex Estilo Urbano",
+        id: 1797177021192,
+        titulo: "Conjunto Infantil Menino Verão Kit Duas Peças Com Short E Camiseta Premium",
         loja: "Shein",
         categoria: "Moda",
-        precoAntigo: 149.90,
-        precoAtual: 89.90,
-        imagem: "https://placehold.co/300x300/f8fafc/1e293b?text=Jaqueta+Shein",
-        link: "https://br.shein.com"
+        precoAntigo: 47.90,
+        precoAtual: 39.96,
+        imagem: "https://img.ltwebstatic.com/v4/p/spmp/2026/12/02/bc/1796214561008cd82e47e0d5232791c9a3097cf9d5_thumbnail_220x293.webp",
+        link: "https://onelink.shein.com/64/6b5amjadtto2?ismg_ol=Hk2m6P5kg5a_01_KOC-C"
     },
     {
-        id: 6,
-        titulo: "Teclado Mecânico Gamer RGB Switch Blue Compacto 60%",
-        loja: "AliExpress",
-        categoria: "Games",
-        precoAntigo: 240.00,
-        precoAtual: 135.50,
-        imagem: "https://placehold.co/300x300/f8fafc/1e293b?text=Teclado+Mecanico",
-        link: "https://pt.aliexpress.com"
+        id: 1797176875209,
+        titulo: "Vestido Multicolorido Infantil e Adolescente com Babados nas Mangas Menina 4 a 16 Anos",
+        loja: "Shein",
+        categoria: "Moda",
+        precoAntigo: 85.99,
+        precoAtual: 35.99,
+        imagem: "https://img.ltwebstatic.com/v4/j/spmp/2026/09/16/e2/1789521872e1b3c6a340ae5c1aae97ee99f28d57e9_thumbnail_220x293.webp",
+        link: "https://onelink.shein.com/64/6b5afqmktfkp?ismg_ol=7URtYCaNOIg_01_KOC-C"
     }
 ];
 
