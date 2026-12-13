@@ -2,7 +2,57 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
-        id: 1,
+        id: 1337,
+        titulo: "Grand Theft Auto VI | XBOX Series S/X",
+        loja: "Instant Gaming",
+        categoria: "XBOX_S_X",
+        precoAntigo: 497.00,
+        precoAtual: 391.37,
+        imagem: "https://gaming-cdn.com/images/products/23244/616x353/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1794968691",
+        link: "https://www.instant-gaming.com/br/23244-comprar-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/?ig=gamer-57f063a"
+    },
+    {
+        id: 3337,
+        titulo: "Phantom Blade Zero | Steam PC",
+        loja: "Instant Gaming",
+        categoria: "Games_PC",
+        precoAntigo: 230.00,
+        precoAtual: 204.97,
+        imagem: "https://gaming-cdn.com/images/products/23616/616x353/phantom-blade-zero-pc-steam-cover.jpg?v=1793261362",
+        link: "https://www.instant-gaming.com/br/23616-comprar-phantom-blade-zero-pc-steam/?ig=gamer-57f063a"
+    },
+    {
+        id: 337,
+        titulo: "Lavadora Portátil Alta Pressão Pistola 1000W 48V 2 Baterias",
+        loja: "Mercado Livre",
+        categoria: "Ferramenta",
+        precoAntigo: 219.90,
+        precoAtual: 93.95,
+        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_879681-MLA95980486738_102025-F.webp",
+        link: "https://meli.la/1zouQr5"
+    },
+    {
+        id: 847,
+        titulo: "Nintendo Switch 2, Modelo Nacional de Tomada",
+        loja: "Mercado Livre",
+        categoria: "Console",
+        precoAntigo: 4599.90,
+        precoAtual: 4277.91,
+        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_785396-MLA99867558581_112025-F.webp",
+        link: "https://meli.la/2cuDC2r"
+    },
+    {
+        id: 841,
+        titulo: "Microsoft Xbox Series S 512gb Standard Cor Branco",
+        loja: "Mercado Livre",
+        categoria: "Console",
+        precoAntigo: 5061.00,
+        precoAtual: 5061.00,
+        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_632101-MLA110165481061_042026-F.webp",
+        link: "https://meli.la/2nyDyv1"
+    },
+    {
+        id: 41,
         titulo: "Resident Evil Requiem | Steam PC",
         loja: "Nuuvem",
         categoria: "Games_PC",
@@ -12,7 +62,7 @@ const produtos = [
         link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fresident-evil-requiem"
     },
     {
-        id: 2,
+        id: 52,
         titulo: "Assassin's Creed Valhalla | Ubisoft Connect PC",
         loja: "Nuuvem",
         categoria: "Games_PC",
@@ -22,7 +72,7 @@ const produtos = [
         link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fassassins-creed-valhalla"
     },
     {
-        id: 3,
+        id: 63,
         titulo: "Grand Theft Auto VI | PlayStation 5",
         loja: "Nuuvem",
         categoria: "PS5",
@@ -32,7 +82,7 @@ const produtos = [
         link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fbundle%2Fgrand-theft-auto-6-playstation"
     },
     {
-        id: 4,
+        id: 94,
         titulo: "Grand Theft Auto VI | XBOX Series S/X",
         loja: "Nuuvem",
         categoria: "XBOX_S_X",
@@ -42,7 +92,7 @@ const produtos = [
         link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fgrand-theft-auto-6-xbox-console"
     },
     {
-        id: 5,
+        id: 85,
         titulo: "The Legend of Zelda™: Ocarina of Time + Nintendo Switch Online 12M | Nintendo Switch 2",
         loja: "Nuuvem",
         categoria: "Switch_2",
@@ -52,7 +102,7 @@ const produtos = [
         link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fthe-legend-of-zelda-fans-nintendo-switch-online"
     },
     {
-        id: 6,
+        id: 76,
         titulo: "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
         loja: "Amazon",
         categoria: "Console",
@@ -62,7 +112,7 @@ const produtos = [
         link: "https://link.amazon/B05i3uqhZ"
     },
     {
-        id: 7,
+        id: 17,
         titulo: "Apple iPhone 16e de 128 GB — Preto",
         loja: "Amazon",
         categoria: "Smartphone",
@@ -72,7 +122,7 @@ const produtos = [
         link: "https://link.amazon/B0eeqWj0I"
     },
     {
-        id: 8,
+        id: 28,
         titulo: "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
         loja: "Amazon",
         categoria: "Console",
@@ -82,7 +132,7 @@ const produtos = [
         link: "https://link.amazon/B08R7prn9"
     },
     {
-        id: 9,
+        id: 39,
         titulo: "Fone de Ouvido Bluetooth X8 Sem Fio – 1 Unidade (Somente Lado Direito), Gancho de Orelha, Controle por Toque, Microfone Integrado",
         loja: "Shein",
         categoria: "Eletronicos",
@@ -92,7 +142,7 @@ const produtos = [
         link: "https://onelink.shein.com/64/6b5aww792lwc?ismg_ol=KwjrU2x95gb_01_KOC-C"
     },
     {
-        id: 10,
+        id: 140,
         titulo: "Conjunto Infantil Menino Verão Kit Duas Peças Com Short E Camiseta Premium",
         loja: "Shein",
         categoria: "Moda",
@@ -102,7 +152,7 @@ const produtos = [
         link: "https://onelink.shein.com/64/6b5amjadtto2?ismg_ol=Hk2m6P5kg5a_01_KOC-C"
     },
     {
-        id: 11,
+        id: 151,
         titulo: "Kit 2 Body Femininos Careca Manga Curta | Suplex Confortável | Moda Verão Casual",
         loja: "Shein",
         categoria: "Moda",
@@ -112,7 +162,17 @@ const produtos = [
         link: "https://onelink.shein.com/64/6b5a0q03g4yr?ismg_ol=FXeZBPBDieZ_01_KOC-C"
     },
     {
-        id: 12,
+        id: 169,
+        titulo: "Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 110/220V",
+        loja: "Mercado Livre",
+        categoria: "Ferramenta",
+        precoAntigo: 299.00,
+        precoAtual: 257.00,
+        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_969245-MLA99639655414_122025-F.webp",
+        link: "https://meli.la/2ZZVQfH"
+    },
+    {
+        id: 162,
         titulo: "kit 2 Calças jeans Feminina Flare",
         loja: "Shein",
         categoria: "Moda",
@@ -122,7 +182,7 @@ const produtos = [
         link: "https://onelink.shein.com/64/6b59uuvse9ll?ismg_ol=4oEBnoBnboR_01_KOC-C"
     },
     {
-        id: 13,
+        id: 173,
         titulo: "Macaquinho Feminino Moda Verao Duna",
         loja: "Shein",
         categoria: "Moda",
@@ -132,7 +192,7 @@ const produtos = [
         link: "https://onelink.shein.com/64/6b4w32e7hwxs?ismg_ol=27QNAs5zJM3_01_KOC-C"
     },
     {
-        id: 14,
+        id: 194,
         titulo: "Vestido Multicolorido Infantil e Adolescente com Babados nas Mangas Menina 4 a 16 Anos",
         loja: "Shein",
         categoria: "Moda",
@@ -140,6 +200,26 @@ const produtos = [
         precoAtual: 35.99,
         imagem: "https://img.ltwebstatic.com/v4/j/spmp/2026/09/16/e2/1789521872e1b3c6a340ae5c1aae97ee99f28d57e9_thumbnail_220x293.webp",
         link: "https://onelink.shein.com/64/6b5afqmktfkp?ismg_ol=7URtYCaNOIg_01_KOC-C"
+    },
+    {
+        id: 185,
+        titulo: "PlayStation® 5 Slim Edição Digital 825 GB Branco - Sony",
+        loja: "Mercado Livre",
+        categoria: "Console",
+        precoAntigo: 5629.99,
+        precoAtual: 5629.99,
+        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_850278-MLA99917137505_112025-F.webp",
+        link: "https://meli.la/1nsuAbE"
+    },
+    {
+        id: 9185,
+        titulo: "BioShock: Legacy Collection | Steam PC",
+        loja: "Green Man Gaming",
+        categoria: "Games_PC",
+        precoAntigo: 89.90,
+        precoAtual: 11.74,
+        imagem: "https://images.greenmangaming.com/8e88719b665743a0962eca354fc2e9f0/1d34c4fb22024a32b61d412811836be4.jpg",
+        link: "https://www.greenmangaming.com/pt/games/bioshock-legacy-collection-pc/"
     }
 ];
 
