@@ -2,6 +2,26 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 922254491947,
+        titulo: "Kit de Ferramentas 46 Peças Completo Profissional - Chave Catraca Reversível, Soquetes e Maleta Compacta",
+        loja: "TikTok",
+        categoria: "Ferramenta",
+        precoAntigo: 79.90,
+        precoAtual: 20.95,
+        imagem: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/fd21289658294a10995d36dd402fd709~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+        link: "https://vt.tiktok.com/ZS9aFLe1GfJdf-UeAE7/"
+    },
+    {
+        id: 922255291947,
+        titulo: "Helicóptero de Indução Infantil Vermelho com Controle Remoto",
+        loja: "TikTok",
+        categoria: "Brinquedo",
+        precoAntigo: 40.87,
+        precoAtual: 20.43,
+        imagem: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f51e50b3ccc64f80bd319040c05fb395~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+        link: "https://vt.tiktok.com/ZS9aFejmxQagu-bDgIj/"
+    },
+    {
         id: 997655291947,
         titulo: "DEVIL MAY CRY 5 + VERGIL | Steam PC",
         loja: "Nuuvem",
