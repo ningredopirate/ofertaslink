@@ -2,6 +2,46 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 9544291947,
+        titulo: "Conjunto LEGO Marvel Homem-Aranha vs. Motocicleta Fantasma",
+        loja: "Amazon",
+        categoria: "Brinquedo",
+        precoAntigo: 99.71,
+        precoAtual: 85.40,
+        imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81d1wGnQBXL._AC_SL1500_.jpg",
+        link: "https://link.amazon/B0bUiUySj"
+    },
+    {
+        id: 544291947,
+        titulo: "Play-Doh, Massinha de Modelar Infantil Conjunto de Brinquedo com Liquidificador de Brinquedo, Acessórios e 5 Potes",
+        loja: "Amazon",
+        categoria: "Brinquedo",
+        precoAntigo: 59.99,
+        precoAtual: 42.20,
+        imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71HyVqL3MRL._AC_SL1500_.jpg",
+        link: "https://link.amazon/B05wrR4bm"
+    },
+    {
+        id: 44291947,
+        titulo: "Boneca Barbie Vestido Surpresa, Rosa Estampado",
+        loja: "Amazon",
+        categoria: "Brinquedo",
+        precoAntigo: 38.50,
+        precoAtual: 24.24,
+        imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61FpU0Mz+gL._AC_SL1000_.jpg",
+        link: "https://link.amazon/B03plee8y"
+    },
+    {
+        id: 1271291947,
+        titulo: "Helicóptero Voador com Controle Remoto Sensor Recarregável Brinquedo Infantil Dia das Criancas",
+        loja: "Shopee",
+        categoria: "Brinquedo",
+        precoAntigo: 37.90,
+        precoAtual: 36.90,
+        imagem: "https://down-br.img.susercontent.com/file/sg-11134201-8259t-mt00eknhdssge5@resize_w450_nl.webp",
+        link: "https://s.shopee.com.br/8KrqrDcsXQ"
+    },
+    {
         id: 271291947,
         titulo: "Jogo Barril Pirata Pula Pula 16 adagas - Tamanho Médio 13x9cm",
         loja: "Shopee",
