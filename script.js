@@ -2,6 +2,86 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 997655291947,
+        titulo: "DEVIL MAY CRY 5 + VERGIL | Steam PC",
+        loja: "Nuuvem",
+        categoria: "Games_PC",
+        precoAntigo: 129.00,
+        precoAtual: 24.90,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/61e1eaf7e07ed3001783b28f/banners/hrmvpkz8skkqpykayktn.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fdevil-may-cry-5-vergil"
+    },
+    {
+        id: 687655291947,
+        titulo: "Mortal Kombat 11 | Steam PC",
+        loja: "Nuuvem",
+        categoria: "Games_PC",
+        precoAntigo: 229.00,
+        precoAtual: 11.49,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/5c5093428810242173c0bb5c/banners/d2m04tkhgphzxvcskrwk.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fmortal-kombat-11"
+    },
+    {
+        id: 68734291947,
+        titulo: "Resident Evil 4 Remake | Steam PC",
+        loja: "Nuuvem",
+        categoria: "Games_PC",
+        precoAntigo: 169.00,
+        precoAtual: 32.99,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/635951f2bdc65c2b68ecb095/banners/etxq8vej3ebm0pz0s5rs.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fresident-evil-4-remake"
+    },
+    {
+        id: 58734291947,
+        titulo: "PRAGMATA | Steam PC",
+        loja: "Nuuvem",
+        categoria: "Games_PC",
+        precoAntigo: 259.00,
+        precoAtual: 154.90,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/693c6d2a391f1d56c4bd4500/banners/ogxwcdgtuedi5uu75ig7.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fpragmata"
+    },
+    {
+        id: 92734291947,
+        titulo: "Fable PRÉ-VENDA | XBOX Series S/X",
+        loja: "Instant Gaming",
+        categoria: "XBOX_S_X",
+        precoAntigo: 349.00,
+        precoAtual: 285.74,
+        imagem: "https://gaming-cdn.com/images/products/22985/616x353/fable-pc-xbox-series-x-s-microsoft-store-cover.jpg?v=1782831857",
+        link: "https://www.instant-gaming.com/br/22985-comprar-fable-pc-xbox-series-x-s-microsoft-store/?ig=gamer-57f063a"
+    },
+    {
+        id: 929544291947,
+        titulo: "Attack on Titan 3 - A.O.T.3 | Steam PC",
+        loja: "Instant Gaming",
+        categoria: "Games_PC",
+        precoAntigo: 349.00,
+        precoAtual: 285.74,
+        imagem: "https://gaming-cdn.com/images/products/23947/616x353/attack-on-titan-3-a-o-t-3-pc-steam-cover.jpg?v=1796641720",
+        link: "https://www.instant-gaming.com/br/23947-comprar-attack-on-titan-3-a-o-t-3-pc-steam/?ig=gamer-57f063a"
+    },
+    {
+        id: 129544291947,
+        titulo: "Grand Theft Auto V Enhanced | Rockstar PC",
+        loja: "Instant Gaming",
+        categoria: "Games_PC",
+        precoAntigo: 150.00,
+        precoAtual: 60.83,
+        imagem: "https://gaming-cdn.com/images/products/4211/616x353/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1768236372",
+        link: "https://www.instant-gaming.com/br/4211-comprar-grand-theft-auto-v-enhanced-pc-rockstar/?ig=gamer-57f063a"
+    },
+    {
+        id: 109544291947,
+        titulo: "Warhammer 40,000: Dawn of War IV Commander Edition | Steam PC",
+        loja: "Instant Gaming",
+        categoria: "Games_PC",
+        precoAntigo: 449.00,
+        precoAtual: 229.83,
+        imagem: "https://gaming-cdn.com/images/products/22689/616x353/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796384614",
+        link: "https://www.instant-gaming.com/br/22689-comprar-warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam/?ig=gamer-57f063a"
+    },
+    {
         id: 9544291947,
         titulo: "Conjunto LEGO Marvel Homem-Aranha vs. Motocicleta Fantasma",
         loja: "Amazon",
