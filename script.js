@@ -2,6 +2,36 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 9314292225,
+        titulo: "Kit Pistola de Fixação Finca Pino Manual",
+        loja: "TikTok",
+        categoria: "Ferramenta",
+        precoAntigo: 100.00,
+        precoAtual: 26.49,
+        imagem: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/d6caeae1104340c296a1f64e357a9689~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+        link: "https://vt.tiktok.com/ZS9aF5P2YRVsA-mIafx/"
+    },
+    {
+        id: 14292225,
+        titulo: "Kit de Parafusadeira Bateria 18V 24 Acessórios",
+        loja: "TikTok",
+        categoria: "Ferramenta",
+        precoAntigo: 216.00,
+        precoAtual: 56.40,
+        imagem: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/82c1482e5ed243e48d9d3dea65602d34~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+        link: "https://vt.tiktok.com/ZS9aFPgKre22q-YGHxk/"
+    },
+    {
+        id: 92225,
+        titulo: "Kit Furadeira e Parafusadeira Sem Fio 21V Com 2 Baterias, Maleta e Acessórios",
+        loja: "TikTok",
+        categoria: "Ferramenta",
+        precoAntigo: 199.00,
+        precoAtual: 99.99,
+        imagem: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9616cac5957048ba9d819d9020cd9086~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+        link: "https://vt.tiktok.com/ZS9aFP5m24kLq-y1Q69/"
+    },
+    {
         id: 922254491947,
         titulo: "Kit de Ferramentas 46 Peças Completo Profissional - Chave Catraca Reversível, Soquetes e Maleta Compacta",
         loja: "TikTok",
