@@ -2,6 +2,16 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 2913437,
+        titulo: "Bicicleta Motorizada Spitfire 80CC ARO 29 MODELO CAICARA KIT BANCO XR COMPLETA",
+        loja: "Shopee",
+        categoria: "Lazer",
+        precoAntigo: 1604.55,
+        precoAtual: 1402.38,
+        imagem: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mi3chl7xqznl84@resize_w450_nl.webp",
+        link: "https://s.shopee.com.br/W8yXpq4Ey"
+    },
+    {
         id: 213437,
         titulo: "Bluetooth + 2.4G Mouse de modo duplo recarregável luz colorida 800-1200-1600 DPI clique silencioso design ergonômico",
         loja: "AliExpress",
