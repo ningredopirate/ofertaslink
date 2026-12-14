@@ -2,6 +2,66 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 271291947,
+        titulo: "Jogo Barril Pirata Pula Pula 16 adagas - Tamanho Médio 13x9cm",
+        loja: "Shopee",
+        categoria: "Brinquedo",
+        precoAntigo: 29.99,
+        precoAtual: 15.99,
+        imagem: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-ls09f5x0f77f4d@resize_w450_nl.webp",
+        link: "https://s.shopee.com.br/30qKSGfVAI"
+    },
+    {
+        id: 71291947,
+        titulo: "Barraca Infantil Menina Tenda Castelo Rosa Com LED",
+        loja: "Shopee",
+        categoria: "Brinquedo",
+        precoAntigo: 80.97,
+        precoAtual: 76.93,
+        imagem: "https://down-br.img.susercontent.com/file/sg-11134201-7rdx3-mbpmzatdgoc9b3@resize_w450_nl.webp",
+        link: "https://s.shopee.com.br/80F0PIUyW2"
+    },
+    {
+        id: 1291947,
+        titulo: "K500 MAX RC Fighter Jet Brinquedo com Giro 360°, Avião de Controle Remoto Inteligente com Suspensão Automática",
+        loja: "Shopee",
+        categoria: "Brinquedo",
+        precoAntigo: 99.89,
+        precoAtual: 94.90,
+        imagem: "https://down-br.img.susercontent.com/file/br-11134207-820mh-mvlhzcc4zk0088@resize_w450_nl.webp",
+        link: "https://s.shopee.com.br/2Vu3qtjZaE"
+    },
+    {
+        id: 291947,
+        titulo: "Carrinho Controle Remoto Recarregável 4x4 Off Road Recarregável USB 1:18 Brinquedo Infantil Menino",
+        loja: "Shopee",
+        categoria: "Brinquedo",
+        precoAntigo: 75.98,
+        precoAtual: 73.70,
+        imagem: "https://down-br.img.susercontent.com/file/br-11134207-820l4-mqcj347f1ji82a@resize_w450_nl.webp",
+        link: "https://s.shopee.com.br/7VIjnk0EeY"
+    },
+    {
+        id: 91947,
+        titulo: "Memória RAM DDR4 8G HYPERX FURY 2666MHZ UDIMM HX426C16FB3/8",
+        loja: "Shopee",
+        categoria: "Hardware",
+        precoAntigo: 366.00,
+        precoAtual: 347.70,
+        imagem: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mbdw44pn0exb7a@resize_w450_nl.webp",
+        link: "https://s.shopee.com.br/3LTApl2FPW"
+    },
+    {
+        id: 29133437,
+        titulo: "Kit Upgrade Processador I5 3470 + Placa Mãe H61 1155 + Memória RAM 8GB DDR3 1600Mhz",
+        loja: "Shopee",
+        categoria: "Hardware",
+        precoAntigo: 464.90,
+        precoAtual: 432.82,
+        imagem: "https://down-br.img.susercontent.com/file/sg-11134201-7rd5t-lwoo8lba64jzb5@resize_w450_nl.webp",
+        link: "https://s.shopee.com.br/80F0Nxxgtf"
+    },
+    {
         id: 2913437,
         titulo: "Bicicleta Motorizada Spitfire 80CC ARO 29 MODELO CAICARA KIT BANCO XR COMPLETA",
         loja: "Shopee",
