@@ -7,7 +7,7 @@ const produtos = [
         loja: "TikTok",
         categoria: "Ferramenta",
         precoAntigo: 100.00,
-        precoAtual: 26.49,
+        precoAtual: 52.99,
         imagem: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/d6caeae1104340c296a1f64e357a9689~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
         link: "https://vt.tiktok.com/ZS9aF5P2YRVsA-mIafx/"
     },
@@ -17,7 +17,7 @@ const produtos = [
         loja: "TikTok",
         categoria: "Ferramenta",
         precoAntigo: 216.00,
-        precoAtual: 56.40,
+        precoAtual: 86.40,
         imagem: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/82c1482e5ed243e48d9d3dea65602d34~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
         link: "https://vt.tiktok.com/ZS9aFPgKre22q-YGHxk/"
     },
@@ -27,7 +27,7 @@ const produtos = [
         loja: "TikTok",
         categoria: "Ferramenta",
         precoAntigo: 199.00,
-        precoAtual: 99.99,
+        precoAtual: 129.99,
         imagem: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9616cac5957048ba9d819d9020cd9086~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
         link: "https://vt.tiktok.com/ZS9aFP5m24kLq-y1Q69/"
     },
@@ -37,7 +37,7 @@ const produtos = [
         loja: "TikTok",
         categoria: "Ferramenta",
         precoAntigo: 79.90,
-        precoAtual: 20.95,
+        precoAtual: 41.90,
         imagem: "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/fd21289658294a10995d36dd402fd709~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
         link: "https://vt.tiktok.com/ZS9aFLe1GfJdf-UeAE7/"
     },
