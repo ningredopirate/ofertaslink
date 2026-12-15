@@ -493,13 +493,13 @@ const produtos = [
     },
     {
         id: 9185,
-        titulo: "BioShock: Legacy Collection | Steam PC",
+        titulo: "Hogwarts Legacy | Steam PC",
         loja: "Green Man Gaming",
         categoria: "Games_PC",
-        precoAntigo: 89.90,
-        precoAtual: 11.74,
-        imagem: "https://images.greenmangaming.com/8e88719b665743a0962eca354fc2e9f0/1d34c4fb22024a32b61d412811836be4.jpg",
-        link: "https://www.greenmangaming.com/pt/games/bioshock-legacy-collection-pc/"
+        precoAntigo: 249.99,
+        precoAtual: 24.50,
+        imagem: "https://images.greenmangaming.com/435b5d2449bd441fa29c0e4191a7af13/eeac939959f84170b92fe1949f3bcdf1.jpg",
+        link: "https://www.greenmangaming.com/pt/games/hogwarts-legacy-pc/"
     }
 ];
 
