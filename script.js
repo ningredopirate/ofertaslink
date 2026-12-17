@@ -2,6 +2,66 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 599118771185,
+        titulo: "Middle-earth: Shadow of War Definitive Edition | Steam PC",
+        loja: "Instant Gaming",
+        categoria: "Games_PC",
+        precoAntigo: 280.00,
+        precoAtual: 16.60,
+        imagem: "https://gaming-cdn.com/images/products/3155/616x353/middle-earth-shadow-of-war-definitive-edition-pc-steam-cover.jpg?v=1792668944",
+        link: "https://www.instant-gaming.com/br/3155-comprar-middle-earth-shadow-of-war-definitive-edition-pc-steam/?ig=gamer-57f063a"
+    },
+    {
+        id: 599118451185,
+        titulo: "Dragon's Dogma 2: Dark Arisen | Steam PC",
+        loja: "Instant Gaming",
+        categoria: "Games_PC",
+        precoAntigo: 219.00,
+        precoAtual: 160.40,
+        imagem: "https://gaming-cdn.com/images/products/23078/616x353/dragon-s-dogma-2-dark-arisen-pc-steam-cover.jpg?v=1792070075",
+        link: "https://www.instant-gaming.com/br/23078-comprar-dragon-s-dogma-2-dark-arisen-pc-steam/?ig=gamer-57f063a"
+    },
+    {
+        id: 572118451185,
+        titulo: "Legacy of Kain: Defiance Remastered | Nintendo Switch",
+        loja: "Instant Gaming",
+        categoria: "Switch",
+        precoAntigo: 154.00,
+        precoAtual: 123.37,
+        imagem: "https://gaming-cdn.com/images/products/23711/616x353/legacy-of-kain-defiance-remastered-switch-nintendo-eshop-cover.jpg?v=1787151651",
+        link: "https://www.instant-gaming.com/br/23711-comprar-legacy-of-kain-defiance-remastered-switch-nintendo-eshop/?ig=gamer-57f063a"
+    },
+    {
+        id: 572288451185,
+        titulo: "Sonic x Shadow Generations | Nintendo Switch",
+        loja: "Instant Gaming",
+        categoria: "Switch",
+        precoAntigo: 309.00,
+        precoAtual: 77.70,
+        imagem: "https://gaming-cdn.com/images/products/24770/616x353/sonic-x-shadow-generations-switch-nintendo-eshop-cover.jpg?v=1796642548",
+        link: "https://www.instant-gaming.com/br/24770-comprar-sonic-x-shadow-generations-switch-nintendo-eshop/?ig=gamer-57f063a"
+    },
+    {
+        id: 5722884579385,
+        titulo: "Street Outlaws: The List | Nintendo Switch",
+        loja: "Instant Gaming",
+        categoria: "Switch",
+        precoAntigo: 247.00,
+        precoAtual: 31.41,
+        imagem: "https://gaming-cdn.com/images/products/24539/616x353/street-outlaws-the-list-switch-nintendo-eshop-cover.jpg?v=1794386650",
+        link: "https://www.instant-gaming.com/br/24539-comprar-street-outlaws-the-list-switch-nintendo-eshop/?ig=gamer-57f063a"
+    },
+    {
+        id: 57224579385,
+        titulo: "Elden Ring Tarnished Edition | Nintendo Switch 2",
+        loja: "Nuuvem",
+        categoria: "Switch_2",
+        precoAntigo: 480.00,
+        precoAtual: 455.90,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/6a8c49b78422d252ef5b2689/banners/pgfam3mb2hvcdnn5bmdb.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fbundle%2Felden-ring-tarnished-edition-nintendo-switch-2"
+    },
+    {
         id: 574579385,
         titulo: "Orbitals | Nintendo Switch 2",
         loja: "Nuuvem",
