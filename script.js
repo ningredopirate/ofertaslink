@@ -2,6 +2,36 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 976314299885,
+        titulo: "Smartphone Samsung Galaxy A17 8GB 256GB 50MP 6.7",
+        loja: "Mercado Livre",
+        categoria: "Ferramenta",
+        precoAntigo: 2099.00,
+        precoAtual: 1264.00,
+        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_781103-MLA99983064831_112025-F.webp",
+        link: "https://meli.la/2U1DgqC"
+    },
+    {
+        id: 976314299925,
+        titulo: "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico",
+        loja: "Mercado Livre",
+        categoria: "Ferramenta",
+        precoAntigo: 219.90,
+        precoAtual: 99.88,
+        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_610931-MLA121520695252_122026-F.webp",
+        link: "https://meli.la/1LxkCkg"
+    },
+    {
+        id: 976314292225,
+        titulo: "Parafusadeira Furadeira The Black Tools TB12A 3/8 a Bateria Cor Amarelo Frequência 60Hz",
+        loja: "Mercado Livre",
+        categoria: "Ferramenta",
+        precoAntigo: 119.90,
+        precoAtual: 69.90,
+        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_648315-MLA113252989356_072026-F.webp",
+        link: "https://meli.la/2MmGAdQ"
+    },
+    {
         id: 9314292225,
         titulo: "Kit Pistola de Fixação Finca Pino Manual",
         loja: "TikTok",
@@ -96,8 +126,8 @@ const produtos = [
         titulo: "Fable PRÉ-VENDA | XBOX Series S/X",
         loja: "Instant Gaming",
         categoria: "XBOX_S_X",
-        precoAntigo: 349.00,
-        precoAtual: 285.74,
+        precoAntigo: 432.00,
+        precoAtual: 302.35,
         imagem: "https://gaming-cdn.com/images/products/22985/616x353/fable-pc-xbox-series-x-s-microsoft-store-cover.jpg?v=1782831857",
         link: "https://www.instant-gaming.com/br/22985-comprar-fable-pc-xbox-series-x-s-microsoft-store/?ig=gamer-57f063a"
     },
@@ -107,7 +137,7 @@ const produtos = [
         loja: "Instant Gaming",
         categoria: "Games_PC",
         precoAntigo: 349.00,
-        precoAtual: 285.74,
+        precoAtual: 283.84,
         imagem: "https://gaming-cdn.com/images/products/23947/616x353/attack-on-titan-3-a-o-t-3-pc-steam-cover.jpg?v=1796641720",
         link: "https://www.instant-gaming.com/br/23947-comprar-attack-on-titan-3-a-o-t-3-pc-steam/?ig=gamer-57f063a"
     },
@@ -117,7 +147,7 @@ const produtos = [
         loja: "Instant Gaming",
         categoria: "Games_PC",
         precoAntigo: 150.00,
-        precoAtual: 60.83,
+        precoAtual: 60.42,
         imagem: "https://gaming-cdn.com/images/products/4211/616x353/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1768236372",
         link: "https://www.instant-gaming.com/br/4211-comprar-grand-theft-auto-v-enhanced-pc-rockstar/?ig=gamer-57f063a"
     },
@@ -127,7 +157,7 @@ const produtos = [
         loja: "Instant Gaming",
         categoria: "Games_PC",
         precoAntigo: 449.00,
-        precoAtual: 229.83,
+        precoAtual: 228.29,
         imagem: "https://gaming-cdn.com/images/products/22689/616x353/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1796384614",
         link: "https://www.instant-gaming.com/br/22689-comprar-warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam/?ig=gamer-57f063a"
     },
@@ -297,7 +327,7 @@ const produtos = [
         loja: "Instant Gaming",
         categoria: "Games_PC",
         precoAntigo: 230.00,
-        precoAtual: 204.97,
+        precoAtual: 203.60,
         imagem: "https://gaming-cdn.com/images/products/23616/616x353/phantom-blade-zero-pc-steam-cover.jpg?v=1793261362",
         link: "https://www.instant-gaming.com/br/23616-comprar-phantom-blade-zero-pc-steam/?ig=gamer-57f063a"
     },
@@ -307,7 +337,7 @@ const produtos = [
         loja: "Mercado Livre",
         categoria: "Ferramenta",
         precoAntigo: 219.90,
-        precoAtual: 93.95,
+        precoAtual: 96.90,
         imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_879681-MLA95980486738_102025-F.webp",
         link: "https://meli.la/1zouQr5"
     },
@@ -316,8 +346,8 @@ const produtos = [
         titulo: "Nintendo Switch 2, Modelo Nacional de Tomada",
         loja: "Mercado Livre",
         categoria: "Console",
-        precoAntigo: 4599.90,
-        precoAtual: 4277.91,
+        precoAntigo: 4625.00,
+        precoAtual: 4302.00,
         imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_785396-MLA99867558581_112025-F.webp",
         link: "https://meli.la/2cuDC2r"
     },
