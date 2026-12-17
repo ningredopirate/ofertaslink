@@ -2,6 +2,66 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 574579385,
+        titulo: "Orbitals | Nintendo Switch 2",
+        loja: "Nuuvem",
+        categoria: "Switch_2",
+        precoAntigo: 180.00,
+        precoAtual: 169.00,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/6a99796c58564726af65401f/banners/zjxgx6buo5bs421yva4z.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fbundle%2Forbitals-nintendo-switch-2"
+    },
+    {
+        id: 83243088294411,
+        titulo: "Minecraft | XBOX Series S/X",
+        loja: "Nuuvem",
+        categoria: "XBOX_S_X",
+        precoAntigo: 70.00,
+        precoAtual: 56.21,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/6491fd2f6160571286e38989/banners/fjefrr5x41xgufnkywmg.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fminecraft"
+    },
+    {
+        id: 9733088294411,
+        titulo: "Call of Duty: Modern Warfare 4 | XBOX Series S/X",
+        loja: "Nuuvem",
+        categoria: "XBOX_S_X",
+        precoAntigo: 349.90,
+        precoAtual: 332.40,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/6ab6946a84fd9aa50508009f/banner/t7zo8u2s00zva1r6ou82.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Fcall-of-duty-modern-warfare-4-xbox"
+    },
+    {
+        id: 9733088299111,
+        titulo: "EA SPORTS FC™ 27 | PlayStation 5",
+        loja: "Nuuvem",
+        categoria: "PS5",
+        precoAntigo: 360.00,
+        precoAtual: 352.50,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/6a2046965b420649019f6e88/banners/ydfafkibi0txafzpdpct.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fbundle%2Fea-sports-fc-27-ps5"
+    },
+    {
+        id: 976388299111,
+        titulo: "Phantom Blade Zero | PlayStation 5",
+        loja: "Nuuvem",
+        categoria: "PS5",
+        precoAntigo: 250.00,
+        precoAtual: 242.50,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/6a7cb0f701e55942c13e8329/banners/sicqzctqvw2l50pju4k2.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fbundle%2Fphantom-blade-zero-ps5"
+    },
+    {
+        id: 976314299111,
+        titulo: "Far Cry 3 | Ubisoft Connect PC",
+        loja: "Nuuvem",
+        categoria: "Games_PC",
+        precoAntigo: 59.99,
+        precoAtual: 11.99,
+        imagem: "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/557dba4769702d0a9c4e1100/banners/nmsyv3r0zp66seeg5g69.jpg",
+        link: "https://click.linksynergy.com/deeplink?id=pPOTPVYLCzM&mid=46796&murl=https%3A%2F%2Fwww.nuuvem.com%2Fbr-pt%2Fitem%2Ffar-cry-3"
+    },
+    {
         id: 976314299885,
         titulo: "Smartphone Samsung Galaxy A17 8GB 256GB 50MP 6.7",
         loja: "Mercado Livre",
@@ -316,8 +376,8 @@ const produtos = [
         titulo: "Grand Theft Auto VI | XBOX Series S/X",
         loja: "Instant Gaming",
         categoria: "XBOX_S_X",
-        precoAntigo: 497.00,
-        precoAtual: 391.37,
+        precoAntigo: 494.00,
+        precoAtual: 388.75,
         imagem: "https://gaming-cdn.com/images/products/23244/616x353/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1794968691",
         link: "https://www.instant-gaming.com/br/23244-comprar-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/?ig=gamer-57f063a"
     },
