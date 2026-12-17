@@ -2,6 +2,46 @@
 // Basta adicionar seus produtos e seus links de afiliado reais no campo "link"
 const produtos = [
     {
+        id: 740155271225,
+        titulo: "Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura",
+        loja: "Amazon",
+        categoria: "Console",
+        precoAntigo: 2299.00,
+        precoAtual: 1599.00,
+        imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
+        link: "https://link.amazon/B0e87ZHRv"
+    },
+    {
+        id: 74014271225,
+        titulo: "Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 Meses de Assinatura",
+        loja: "Amazon",
+        categoria: "Console",
+        precoAntigo: 4799.90,
+        precoAtual: 3999.90,
+        imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/611mGqPYHAL._AC_SL1000_.jpg",
+        link: "https://link.amazon/B0augbBT2"
+    },
+    {
+        id: 599114271225,
+        titulo: "Injustice 2 Legendary Edition | Steam PC",
+        loja: "Instant Gaming",
+        categoria: "Games_PC",
+        precoAntigo: 280.00,
+        precoAtual: 16.60,
+        imagem: "https://gaming-cdn.com/images/products/2757/616x353/injustice-2-legendary-edition-pc-steam-cover.jpg?v=1796982624",
+        link: "https://www.instant-gaming.com/br/2757-comprar-injustice-2-legendary-edition-pc-steam/?ig=gamer-57f063a"
+    },
+    {
+        id: 599118771225,
+        titulo: "Injustice: Gods Among Us Ultimate Edition | Steam PC",
+        loja: "Instant Gaming",
+        categoria: "Games_PC",
+        precoAntigo: 123.00,
+        precoAtual: 7.34,
+        imagem: "https://gaming-cdn.com/images/products/369/616x353/injustice-gods-among-us-ultimate-edition-pc-steam-cover.jpg?v=1796982611",
+        link: "https://www.instant-gaming.com/br/369-comprar-injustice-gods-among-us-ultimate-edition-pc-steam/?ig=gamer-57f063a"
+    },
+    {
         id: 599118771185,
         titulo: "Middle-earth: Shadow of War Definitive Edition | Steam PC",
         loja: "Instant Gaming",
@@ -463,13 +503,13 @@ const produtos = [
     },
     {
         id: 847,
-        titulo: "Nintendo Switch 2, Modelo Nacional de Tomada",
+        titulo: "Nintendo Switch 2 + EA Sports FC 27",
         loja: "Mercado Livre",
         categoria: "Console",
-        precoAntigo: 4625.00,
-        precoAtual: 4302.00,
-        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_785396-MLA99867558581_112025-F.webp",
-        link: "https://meli.la/2cuDC2r"
+        precoAntigo: 4699.90,
+        precoAtual: 3989.05,
+        imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_752647-MLA118763433664_102026-F.webp",
+        link: "https://meli.la/2zxzKYQ"
     },
     {
         id: 841,
@@ -537,7 +577,7 @@ const produtos = [
         loja: "Amazon",
         categoria: "Console",
         precoAntigo: 2699.90,
-        precoAtual: 1757.40,
+        precoAtual: 1849.90,
         imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61JwTVae3+L._AC_SL1000_.jpg",
         link: "https://link.amazon/B05i3uqhZ"
     },
@@ -553,13 +593,13 @@ const produtos = [
     },
     {
         id: 28,
-        titulo: "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
+        titulo: "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7",
         loja: "Amazon",
         categoria: "Console",
-        precoAntigo: 5099.90,
-        precoAtual: 4649.90,
+        precoAntigo: 4399.90,
+        precoAtual: 4399.90,
         imagem: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71IkUBtdDGL._AC_SL1500_.jpg",
-        link: "https://link.amazon/B08R7prn9"
+        link: "https://link.amazon/B0gPpmpVM"
     },
     {
         id: 39,
@@ -636,8 +676,8 @@ const produtos = [
         titulo: "PlayStation® 5 Slim Edição Digital 825 GB Branco - Sony",
         loja: "Mercado Livre",
         categoria: "Console",
-        precoAntigo: 5629.99,
-        precoAtual: 5629.99,
+        precoAntigo: 5350.00,
+        precoAtual: 5350.00,
         imagem: "https://http2.mlstatic.com/D_NQ_NP_2X_850278-MLA99917137505_112025-F.webp",
         link: "https://meli.la/1nsuAbE"
     },
